@@ -1,17 +1,17 @@
-Quantum Error Correction Research
+# Quantum Error Correction Research
 
 Researcher: Gilbert Julius Silaen
 Affiliation: Universitas Indonesia (UI)
 Project Period: 2026
 Version: 1.0
 
-Research Title
+## Research Title
 
 Symplectic Analysis of Single-Fault Propagation in Syndrome-Extraction Circuits for Quantum LDPC Codes
 
 A Computational Investigation Using Stabilizer-Code Simulation
 
-Abstract
+## Abstract
 
 This project investigates the computational analysis of Pauli-error propagation in ancilla-based stabilizer syndrome-extraction circuits using binary symplectic methods.
 
@@ -19,7 +19,7 @@ The research develops a simulation framework for representing Pauli operators, c
 
 The Steane [[7,1,3]] quantum error-correcting code is used as a validation prototype. The computational framework is intended to provide a foundation for further investigation of quantum low-density parity-check (QLDPC) codes.
 
-Research Objectives
+## Research Objectives
 
 1. Implement binary symplectic representations of Pauli operators.
 2. Construct and validate stabilizer and CSS code structures.
@@ -28,7 +28,7 @@ Research Objectives
 5. Analyze syndrome distinguishability and stabilizer equivalence.
 6. Establish a computational framework that can be extended to quantum LDPC codes.
 
-Computational Framework
+## Computational Framework
 
 The project is organized into six computational stages:
 
@@ -41,7 +41,7 @@ The project is organized into six computational stages:
 
 The implementation uses Python and Jupyter Notebooks.
 
-Preliminary Results
+## Preliminary Results
 
 The integrated Steane-code validation experiment produced the following results:
 
@@ -58,7 +58,7 @@ Pairwise analysis identified 64 pairs of fault cases with identical sequential m
 
 These pairs are distinguishability witnesses within the modeled circuit. They are not independent logical failures, a logical error rate, or proof of full fault tolerance.
 
-Research Limitations
+## Research Limitations
 
 The current implementation has several limitations:
 
@@ -70,17 +70,17 @@ The current implementation has several limitations:
 
 No claim of research novelty or full fault tolerance is made.
 
-Repository Structure
+## Repository Structure
 
 The repository contains computational notebooks, research documentation, and supporting files.
 
-Reproducibility
+## Reproducibility
 
 The notebooks are designed to be executed in sequence using Python and Jupyter Notebook or Google Colab.
 
 Notebooks 04 and 05 use serialized intermediate results. Notebook 04 should be executed before Notebook 05, and the generated data file must remain available at the path expected by Notebook 05.
 
-Research Documentation
+## Research Documentation
 
 The repository includes:
 
@@ -88,7 +88,7 @@ The repository includes:
 - Technical Documentation
 - Six computational Jupyter Notebooks
 
-License
+## License
 
 The source code in this repository is distributed under the MIT License.
 
