@@ -1,8 +1,11 @@
 # Quantum Error Correction Research
 
 Researcher: Gilbert Julius Silaen
+
 Affiliation: Universitas Indonesia (UI)
+
 Project Period: 2026
+
 Version: 1.0
 
 ## Research Title
@@ -95,4 +98,5 @@ The source code in this repository is distributed under the MIT License.
 ---
 
 Researcher: Gilbert Julius Silaen
+
 Institution: Universitas Indonesia
